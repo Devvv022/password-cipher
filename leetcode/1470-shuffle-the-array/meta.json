@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "number": 1470,
+  "slug": "shuffle-the-array",
+  "title": "Shuffle the Array",
+  "url": "https://leetcode.com/problems/shuffle-the-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "acceptance": 88.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1964652064,
+    "solvedAt": "2026-03-31T08:37:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "8 ms",
+    "runtimeMs": 8,
+    "runtimeBeats": 9.47,
+    "memory": "13.4 MB",
+    "memoryBytes": 13384000,
+    "memoryBeats": 63.02
+  },
+  "solves": [
+    {
+      "id": 1964652064,
+      "solvedAt": "2026-03-31T08:37:23Z"
+    }
+  ]
+}

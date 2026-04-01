@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3798,
+  "slug": "largest-even-number",
+  "title": "Largest Even Number",
+  "url": "https://leetcode.com/problems/largest-even-number/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 68.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1965768416,
+    "solvedAt": "2026-04-01T11:13:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 2.8,
+    "memory": "8.5 MB",
+    "memoryBytes": 8452000,
+    "memoryBeats": 73.95
+  },
+  "solves": [
+    {
+      "id": 1965767936,
+      "solvedAt": "2026-04-01T11:13:09Z"
+    },
+    {
+      "id": 1965768416,
+      "solvedAt": "2026-04-01T11:13:52Z"
+    }
+  ]
+}

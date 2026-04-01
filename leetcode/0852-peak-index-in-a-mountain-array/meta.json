@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 852,
+  "slug": "peak-index-in-a-mountain-array",
+  "title": "Peak Index in a Mountain Array",
+  "url": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Ternary Search",
+      "slug": "ternary-search"
+    }
+  ],
+  "acceptance": 66.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1964745563,
+    "solvedAt": "2026-03-31T10:35:01Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "63.5 MB",
+    "memoryBytes": 63492000,
+    "memoryBeats": 55.65
+  },
+  "solves": [
+    {
+      "id": 1964731584,
+      "solvedAt": "2026-03-31T10:17:48Z"
+    },
+    {
+      "id": 1964734985,
+      "solvedAt": "2026-03-31T10:21:57Z"
+    },
+    {
+      "id": 1964745563,
+      "solvedAt": "2026-03-31T10:35:01Z"
+    }
+  ]
+}

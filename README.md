@@ -23,6 +23,6 @@ Simple password protection system using cipher-decipher
 
 | Platform | Solved |
 | :-- | --: |
-| [LeetCode](leetcode) | 7 |
-| **Total** | **7** |
+| [LeetCode](leetcode) | 12 |
+| **Total** | **12** |
 <!-- solvecommit:end -->

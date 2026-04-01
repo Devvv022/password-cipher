@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 1365,
+  "slug": "how-many-numbers-are-smaller-than-the-current-number",
+  "title": "How Many Numbers Are Smaller Than the Current Number",
+  "url": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting Sort",
+      "slug": "counting-sort"
+    }
+  ],
+  "acceptance": 87.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1965829981,
+    "solvedAt": "2026-04-01T12:50:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "11 ms",
+    "runtimeMs": 11,
+    "runtimeBeats": 26.06,
+    "memory": "14.3 MB",
+    "memoryBytes": 14268000,
+    "memoryBeats": 38.79
+  },
+  "solves": [
+    {
+      "id": 1965829981,
+      "solvedAt": "2026-04-01T12:50:10Z"
+    }
+  ]
+}
