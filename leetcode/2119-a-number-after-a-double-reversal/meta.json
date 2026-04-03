@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2119,
+  "slug": "a-number-after-a-double-reversal",
+  "title": "A Number After a Double Reversal",
+  "url": "https://leetcode.com/problems/a-number-after-a-double-reversal/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 82.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1965847272,
+    "solvedAt": "2026-04-01T13:12:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "7.6 MB",
+    "memoryBytes": 7588000,
+    "memoryBeats": 91.91
+  },
+  "solves": [
+    {
+      "id": 1965846660,
+      "solvedAt": "2026-04-01T13:11:50Z"
+    },
+    {
+      "id": 1965847272,
+      "solvedAt": "2026-04-01T13:12:34Z"
+    }
+  ]
+}
