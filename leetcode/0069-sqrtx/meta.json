@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 69,
+  "slug": "sqrtx",
+  "title": "Sqrt(x)",
+  "url": "https://leetcode.com/problems/sqrtx/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Newton's Method",
+      "slug": "newtons-method"
+    }
+  ],
+  "acceptance": 42.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1968357153,
+    "solvedAt": "2026-04-04T07:03:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.4 MB",
+    "memoryBytes": 8428000,
+    "memoryBeats": 66.11
+  },
+  "solves": [
+    {
+      "id": 1967954987,
+      "solvedAt": "2026-04-03T17:41:08Z"
+    },
+    {
+      "id": 1968357153,
+      "solvedAt": "2026-04-04T07:03:16Z"
+    }
+  ]
+}

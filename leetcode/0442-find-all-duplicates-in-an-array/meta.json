@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 442,
+  "slug": "find-all-duplicates-in-an-array",
+  "title": "Find All Duplicates in an Array",
+  "url": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 77.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1969306128,
+    "solvedAt": "2026-04-05T05:44:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "20 ms",
+    "runtimeMs": 20,
+    "runtimeBeats": 36.36,
+    "memory": "48.5 MB",
+    "memoryBytes": 48540000,
+    "memoryBeats": 57.52
+  },
+  "solves": [
+    {
+      "id": 1969305852,
+      "solvedAt": "2026-04-05T05:44:04Z"
+    },
+    {
+      "id": 1969306128,
+      "solvedAt": "2026-04-05T05:44:24Z"
+    }
+  ]
+}

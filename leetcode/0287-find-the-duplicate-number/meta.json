@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "number": 287,
+  "slug": "find-the-duplicate-number",
+  "title": "Find the Duplicate Number",
+  "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Pigeonhole Principle",
+      "slug": "pigeonhole-principle"
+    },
+    {
+      "name": "Floyd's Cycle Finding Algorithm",
+      "slug": "floyds-cycle-finding-algorithm"
+    }
+  ],
+  "acceptance": 65.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1969547369,
+    "solvedAt": "2026-04-05T10:57:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "43 ms",
+    "runtimeMs": 43,
+    "runtimeBeats": 21.55,
+    "memory": "65.2 MB",
+    "memoryBytes": 65156000,
+    "memoryBeats": 30.08
+  },
+  "solves": [
+    {
+      "id": 1969545411,
+      "solvedAt": "2026-04-05T10:54:19Z"
+    },
+    {
+      "id": 1969545533,
+      "solvedAt": "2026-04-05T10:54:28Z"
+    },
+    {
+      "id": 1969547204,
+      "solvedAt": "2026-04-05T10:56:51Z"
+    },
+    {
+      "id": 1969547369,
+      "solvedAt": "2026-04-05T10:57:03Z"
+    }
+  ]
+}
