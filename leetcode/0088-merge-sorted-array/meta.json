@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 88,
+  "slug": "merge-sorted-array",
+  "title": "Merge Sorted Array",
+  "url": "https://leetcode.com/problems/merge-sorted-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 56.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1979182317,
+    "solvedAt": "2026-04-15T13:05:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "12.3 MB",
+    "memoryBytes": 12256000,
+    "memoryBeats": 91.64
+  },
+  "solves": [
+    {
+      "id": 1979182317,
+      "solvedAt": "2026-04-15T13:05:55Z"
+    }
+  ]
+}

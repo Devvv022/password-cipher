@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2485,
+  "slug": "find-the-pivot-integer",
+  "title": "Find the Pivot Integer",
+  "url": "https://leetcode.com/problems/find-the-pivot-integer/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 83.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1984629291,
+    "solvedAt": "2026-04-21T16:37:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.2 MB",
+    "memoryBytes": 8204000,
+    "memoryBeats": 9.41
+  },
+  "solves": [
+    {
+      "id": 1968315009,
+      "solvedAt": "2026-04-04T06:13:27Z"
+    },
+    {
+      "id": 1968315207,
+      "solvedAt": "2026-04-04T06:13:41Z"
+    },
+    {
+      "id": 1984629291,
+      "solvedAt": "2026-04-21T16:37:32Z"
+    }
+  ]
+}
