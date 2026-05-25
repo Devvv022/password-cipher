@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 151,
+  "slug": "reverse-words-in-a-string",
+  "title": "Reverse Words in a String",
+  "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 58.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2008681003,
+    "solvedAt": "2026-05-21T04:32:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 68.59,
+    "memory": "10 MB",
+    "memoryBytes": 10032000,
+    "memoryBeats": 73.81
+  },
+  "solves": [
+    {
+      "id": 2008681003,
+      "solvedAt": "2026-05-21T04:32:28Z"
+    }
+  ]
+}

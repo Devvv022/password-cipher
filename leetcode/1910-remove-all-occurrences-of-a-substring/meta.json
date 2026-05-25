@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1910,
+  "slug": "remove-all-occurrences-of-a-substring",
+  "title": "Remove All Occurrences of a Substring",
+  "url": "https://leetcode.com/problems/remove-all-occurrences-of-a-substring/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 78.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2009531171,
+    "solvedAt": "2026-05-22T04:03:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9.2 MB",
+    "memoryBytes": 9212000,
+    "memoryBeats": 67.32
+  },
+  "solves": [
+    {
+      "id": 2009531171,
+      "solvedAt": "2026-05-22T04:03:27Z"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 1855,
+  "slug": "maximum-distance-between-a-pair-of-values",
+  "title": "Maximum Distance Between a Pair of Values",
+  "url": "https://leetcode.com/problems/maximum-distance-between-a-pair-of-values/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 61.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2011769583,
+    "solvedAt": "2026-05-24T13:57:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "20 ms",
+    "runtimeMs": 20,
+    "runtimeBeats": 12.59,
+    "memory": "102.1 MB",
+    "memoryBytes": 102120000,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 1982780725,
+      "solvedAt": "2026-04-19T15:32:21Z"
+    },
+    {
+      "id": 1982780864,
+      "solvedAt": "2026-04-19T15:32:34Z"
+    },
+    {
+      "id": 2011769583,
+      "solvedAt": "2026-05-24T13:57:55Z"
+    }
+  ]
+}

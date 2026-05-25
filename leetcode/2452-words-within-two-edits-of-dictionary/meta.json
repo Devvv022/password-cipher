@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 2452,
+  "slug": "words-within-two-edits-of-dictionary",
+  "title": "Words Within Two Edits of Dictionary",
+  "url": "https://leetcode.com/problems/words-within-two-edits-of-dictionary/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ],
+  "acceptance": 73.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2012905255,
+    "solvedAt": "2026-05-25T18:10:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 68.93,
+    "memory": "12.3 MB",
+    "memoryBytes": 12308000,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 1985373991,
+      "solvedAt": "2026-04-22T14:08:40Z"
+    },
+    {
+      "id": 1985388835,
+      "solvedAt": "2026-04-22T14:27:02Z"
+    },
+    {
+      "id": 1986404972,
+      "solvedAt": "2026-04-23T18:03:01Z"
+    },
+    {
+      "id": 2012905255,
+      "solvedAt": "2026-05-25T18:10:04Z"
+    }
+  ]
+}
