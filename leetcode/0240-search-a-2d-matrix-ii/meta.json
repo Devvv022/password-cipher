@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 240,
+  "slug": "search-a-2d-matrix-ii",
+  "title": "Search a 2D Matrix II",
+  "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 58.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2015215960,
+    "solvedAt": "2026-05-28T06:51:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "43 ms",
+    "runtimeMs": 43,
+    "runtimeBeats": 89.51,
+    "memory": "18.6 MB",
+    "memoryBytes": 18592000,
+    "memoryBeats": 74.74
+  },
+  "solves": [
+    {
+      "id": 2015214318,
+      "solvedAt": "2026-05-28T06:49:16Z"
+    },
+    {
+      "id": 2015215960,
+      "solvedAt": "2026-05-28T06:51:03Z"
+    }
+  ]
+}

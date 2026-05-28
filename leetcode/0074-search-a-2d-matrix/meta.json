@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 74,
+  "slug": "search-a-2d-matrix",
+  "title": "Search a 2D Matrix",
+  "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 54.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2015182621,
+    "solvedAt": "2026-05-28T06:14:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "13.4 MB",
+    "memoryBytes": 13388000,
+    "memoryBeats": 22.99
+  },
+  "solves": [
+    {
+      "id": 2015182621,
+      "solvedAt": "2026-05-28T06:14:49Z"
+    }
+  ]
+}
