@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 54,
+  "slug": "spiral-matrix",
+  "title": "Spiral Matrix",
+  "url": "https://leetcode.com/problems/spiral-matrix/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 58.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2017431623,
+    "solvedAt": "2026-05-30T17:05:59Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9.5 MB",
+    "memoryBytes": 9476000,
+    "memoryBeats": 17.08
+  },
+  "solves": [
+    {
+      "id": 2015090922,
+      "solvedAt": "2026-05-28T04:10:39Z"
+    },
+    {
+      "id": 2017431623,
+      "solvedAt": "2026-05-30T17:05:59Z"
+    }
+  ]
+}

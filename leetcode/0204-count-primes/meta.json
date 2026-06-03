@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "number": 204,
+  "slug": "count-primes",
+  "title": "Count Primes",
+  "url": "https://leetcode.com/problems/count-primes/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    },
+    {
+      "name": "Primality Test",
+      "slug": "primality-test"
+    },
+    {
+      "name": "Sieve Theory",
+      "slug": "sieve-theory"
+    },
+    {
+      "name": "Prime Number Sieve",
+      "slug": "prime-number-sieve"
+    }
+  ],
+  "acceptance": 35.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2015457104,
+    "solvedAt": "2026-05-28T12:04:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "199 ms",
+    "runtimeMs": 199,
+    "runtimeBeats": 82.47,
+    "memory": "12.7 MB",
+    "memoryBytes": 12728000,
+    "memoryBeats": 95.77
+  },
+  "solves": [
+    {
+      "id": 2015453801,
+      "solvedAt": "2026-05-28T11:59:50Z"
+    },
+    {
+      "id": 2015454660,
+      "solvedAt": "2026-05-28T12:00:57Z"
+    },
+    {
+      "id": 2015455351,
+      "solvedAt": "2026-05-28T12:01:51Z"
+    },
+    {
+      "id": 2015457104,
+      "solvedAt": "2026-05-28T12:04:13Z"
+    }
+  ]
+}
