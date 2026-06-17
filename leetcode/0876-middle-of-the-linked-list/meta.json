@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 876,
+  "slug": "middle-of-the-linked-list",
+  "title": "Middle of the Linked List",
+  "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 82.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2036179774,
+    "solvedAt": "2026-06-17T09:26:40Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "10 MB",
+    "memoryBytes": 10020000,
+    "memoryBeats": 22.15
+  },
+  "solves": [
+    {
+      "id": 2036172733,
+      "solvedAt": "2026-06-17T09:20:13Z"
+    },
+    {
+      "id": 2036179774,
+      "solvedAt": "2026-06-17T09:26:39Z"
+    }
+  ]
+}

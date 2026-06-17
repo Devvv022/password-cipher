@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 19,
+  "slug": "remove-nth-node-from-end-of-list",
+  "title": "Remove Nth Node From End of List",
+  "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 53.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2036135590,
+    "solvedAt": "2026-06-17T08:45:15Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "14.9 MB",
+    "memoryBytes": 14884000,
+    "memoryBeats": 59.74
+  },
+  "solves": [
+    {
+      "id": 2036102486,
+      "solvedAt": "2026-06-17T08:11:45Z"
+    },
+    {
+      "id": 2036121345,
+      "solvedAt": "2026-06-17T08:31:01Z"
+    },
+    {
+      "id": 2036135590,
+      "solvedAt": "2026-06-17T08:45:14Z"
+    }
+  ]
+}
