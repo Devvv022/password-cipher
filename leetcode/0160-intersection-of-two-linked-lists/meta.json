@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 160,
+  "slug": "intersection-of-two-linked-lists",
+  "title": "Intersection of Two Linked Lists",
+  "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 65.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2040584402,
+    "solvedAt": "2026-06-21T05:13:59Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "runtimeBeats": 25.2,
+    "memory": "23.9 MB",
+    "memoryBytes": 23868000,
+    "memoryBeats": 69.43
+  },
+  "solves": [
+    {
+      "id": 2036574425,
+      "solvedAt": "2026-06-17T16:03:14Z"
+    },
+    {
+      "id": 2040570839,
+      "solvedAt": "2026-06-21T04:57:50Z"
+    },
+    {
+      "id": 2040584402,
+      "solvedAt": "2026-06-21T05:13:59Z"
+    }
+  ]
+}
