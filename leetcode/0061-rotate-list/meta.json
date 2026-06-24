@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 61,
+  "slug": "rotate-list",
+  "title": "Rotate List",
+  "url": "https://leetcode.com/problems/rotate-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 43.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2042912235,
+    "solvedAt": "2026-06-23T05:21:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "16.4 MB",
+    "memoryBytes": 16368000,
+    "memoryBeats": 27.17
+  },
+  "solves": [
+    {
+      "id": 2042912235,
+      "solvedAt": "2026-06-23T05:21:34Z"
+    }
+  ]
+}

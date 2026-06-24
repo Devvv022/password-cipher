@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2095,
+  "slug": "delete-the-middle-node-of-a-linked-list",
+  "title": "Delete the Middle Node of a Linked List",
+  "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 60.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2040811792,
+    "solvedAt": "2026-06-21T09:21:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "312.2 MB",
+    "memoryBytes": 312168000,
+    "memoryBeats": 9.43
+  },
+  "solves": [
+    {
+      "id": 2040811792,
+      "solvedAt": "2026-06-21T09:21:28Z"
+    }
+  ]
+}
