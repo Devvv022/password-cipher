@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 3217,
+  "slug": "delete-nodes-from-linked-list-present-in-array",
+  "title": "Delete Nodes From Linked List Present in Array",
+  "url": "https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    }
+  ],
+  "acceptance": 69.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2044020055,
+    "solvedAt": "2026-06-24T03:35:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "85 ms",
+    "runtimeMs": 85,
+    "runtimeBeats": 93.64,
+    "memory": "263.4 MB",
+    "memoryBytes": 263412000,
+    "memoryBeats": 27.69
+  },
+  "solves": [
+    {
+      "id": 2044013177,
+      "solvedAt": "2026-06-24T03:24:23Z"
+    },
+    {
+      "id": 2044020055,
+      "solvedAt": "2026-06-24T03:35:08Z"
+    }
+  ]
+}
