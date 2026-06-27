@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 907,
+  "slug": "sum-of-subarray-minimums",
+  "title": "Sum of Subarray Minimums",
+  "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "acceptance": 39.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2047973041,
+    "solvedAt": "2026-06-27T15:19:06Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "87 ms",
+    "runtimeMs": 87,
+    "runtimeBeats": 26.56,
+    "memory": "193.3 MB",
+    "memoryBytes": 193344000,
+    "memoryBeats": 45.34
+  },
+  "solves": [
+    {
+      "id": 2047973041,
+      "solvedAt": "2026-06-27T15:19:05Z"
+    }
+  ]
+}

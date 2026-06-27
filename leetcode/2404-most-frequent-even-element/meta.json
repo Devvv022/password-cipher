@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2404,
+  "slug": "most-frequent-even-element",
+  "title": "Most Frequent Even Element",
+  "url": "https://leetcode.com/problems/most-frequent-even-element/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 54.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2046709312,
+    "solvedAt": "2026-06-26T10:31:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "32 ms",
+    "runtimeMs": 32,
+    "runtimeBeats": 47.47,
+    "memory": "41.9 MB",
+    "memoryBytes": 41908000,
+    "memoryBeats": 43.59
+  },
+  "solves": [
+    {
+      "id": 2046703459,
+      "solvedAt": "2026-06-26T10:25:35Z"
+    },
+    {
+      "id": 2046709312,
+      "solvedAt": "2026-06-26T10:31:49Z"
+    }
+  ]
+}

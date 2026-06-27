@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 42,
+  "slug": "trapping-rain-water",
+  "title": "Trapping Rain Water",
+  "url": "https://leetcode.com/problems/trapping-rain-water/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "acceptance": 68.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2047573494,
+    "solvedAt": "2026-06-27T07:34:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "27.4 MB",
+    "memoryBytes": 27376000,
+    "memoryBeats": 11
+  },
+  "solves": [
+    {
+      "id": 2047573494,
+      "solvedAt": "2026-06-27T07:34:23Z"
+    }
+  ]
+}
