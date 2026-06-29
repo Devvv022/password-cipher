@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 402,
+  "slug": "remove-k-digits",
+  "title": "Remove K Digits",
+  "url": "https://leetcode.com/problems/remove-k-digits/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "acceptance": 38.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2050249708,
+    "solvedAt": "2026-06-29T15:55:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "5 ms",
+    "runtimeMs": 5,
+    "runtimeBeats": 35.96,
+    "memory": "13.7 MB",
+    "memoryBytes": 13708000,
+    "memoryBeats": 6.28
+  },
+  "solves": [
+    {
+      "id": 2050249708,
+      "solvedAt": "2026-06-29T15:55:47Z"
+    }
+  ]
+}

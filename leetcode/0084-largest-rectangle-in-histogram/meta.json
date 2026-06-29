@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 84,
+  "slug": "largest-rectangle-in-histogram",
+  "title": "Largest Rectangle in Histogram",
+  "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    },
+    {
+      "name": "Range Minimum/Maximum Query",
+      "slug": "range-minimum-maximum-query"
+    }
+  ],
+  "acceptance": 51.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2050094990,
+    "solvedAt": "2026-06-29T13:24:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "20 ms",
+    "runtimeMs": 20,
+    "runtimeBeats": 71.19,
+    "memory": "81.3 MB",
+    "memoryBytes": 81280000,
+    "memoryBeats": 67.32
+  },
+  "solves": [
+    {
+      "id": 2050042707,
+      "solvedAt": "2026-06-29T12:27:55Z"
+    },
+    {
+      "id": 2050094990,
+      "solvedAt": "2026-06-29T13:24:50Z"
+    }
+  ]
+}

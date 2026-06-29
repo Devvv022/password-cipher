@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 85,
+  "slug": "maximal-rectangle",
+  "title": "Maximal Rectangle",
+  "url": "https://leetcode.com/problems/maximal-rectangle/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "acceptance": 60.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2050144942,
+    "solvedAt": "2026-06-29T14:15:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "14 ms",
+    "runtimeMs": 14,
+    "runtimeBeats": 23.59,
+    "memory": "22.1 MB",
+    "memoryBytes": 22076000,
+    "memoryBeats": 17.9
+  },
+  "solves": [
+    {
+      "id": 2050144942,
+      "solvedAt": "2026-06-29T14:15:51Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 735,
+  "slug": "asteroid-collision",
+  "title": "Asteroid Collision",
+  "url": "https://leetcode.com/problems/asteroid-collision/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 49.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2048883736,
+    "solvedAt": "2026-06-28T11:33:19Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "7 ms",
+    "runtimeMs": 7,
+    "runtimeBeats": 6.33,
+    "memory": "22.4 MB",
+    "memoryBytes": 22436000,
+    "memoryBeats": 11.86
+  },
+  "solves": [
+    {
+      "id": 2048883736,
+      "solvedAt": "2026-06-28T11:33:18Z"
+    }
+  ]
+}
