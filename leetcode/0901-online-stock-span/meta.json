@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "number": 901,
+  "slug": "online-stock-span",
+  "title": "Online Stock Span",
+  "url": "https://leetcode.com/problems/online-stock-span/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    },
+    {
+      "name": "Data Stream",
+      "slug": "data-stream"
+    }
+  ],
+  "acceptance": 70.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2053067133,
+    "solvedAt": "2026-07-02T05:32:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "24 ms",
+    "runtimeMs": 24,
+    "runtimeBeats": 100,
+    "memory": "91.9 MB",
+    "memoryBytes": 91928000,
+    "memoryBeats": 99.95
+  },
+  "solves": [
+    {
+      "id": 2052999893,
+      "solvedAt": "2026-07-02T04:28:58Z"
+    },
+    {
+      "id": 2053066672,
+      "solvedAt": "2026-07-02T05:31:54Z"
+    },
+    {
+      "id": 2053066847,
+      "solvedAt": "2026-07-02T05:32:05Z"
+    },
+    {
+      "id": 2053067133,
+      "solvedAt": "2026-07-02T05:32:21Z"
+    }
+  ]
+}
