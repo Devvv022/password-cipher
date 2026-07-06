@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 29,
+  "slug": "divide-two-integers",
+  "title": "Divide Two Integers",
+  "url": "https://leetcode.com/problems/divide-two-integers/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 20.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2057733954,
+    "solvedAt": "2026-07-06T07:39:59Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.7 MB",
+    "memoryBytes": 8720000,
+    "memoryBeats": 30.62
+  },
+  "solves": [
+    {
+      "id": 2057733954,
+      "solvedAt": "2026-07-06T07:39:58Z"
+    }
+  ]
+}
