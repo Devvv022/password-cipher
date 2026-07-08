@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1752,
+  "slug": "check-if-array-is-sorted-and-rotated",
+  "title": "Check if Array Is Sorted and Rotated",
+  "url": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "acceptance": 57.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2060272442,
+    "solvedAt": "2026-07-08T08:54:31Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.3 MB",
+    "memoryBytes": 11332000,
+    "memoryBeats": 21.23
+  },
+  "solves": [
+    {
+      "id": 2007818981,
+      "solvedAt": "2026-05-20T05:09:20Z"
+    },
+    {
+      "id": 2028388109,
+      "solvedAt": "2026-06-10T08:16:09Z"
+    },
+    {
+      "id": 2060272442,
+      "solvedAt": "2026-07-08T08:54:31Z"
+    }
+  ]
+}

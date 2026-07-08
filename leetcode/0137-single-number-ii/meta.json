@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 137,
+  "slug": "single-number-ii",
+  "title": "Single Number II",
+  "url": "https://leetcode.com/problems/single-number-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 68.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2058161044,
+    "solvedAt": "2026-07-06T14:42:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "4 ms",
+    "runtimeMs": 4,
+    "runtimeBeats": 41.71,
+    "memory": "14.2 MB",
+    "memoryBytes": 14152000,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 2058161044,
+      "solvedAt": "2026-07-06T14:42:11Z"
+    }
+  ]
+}

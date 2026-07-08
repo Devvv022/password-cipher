@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 67,
+  "slug": "add-binary",
+  "title": "Add Binary",
+  "url": "https://leetcode.com/problems/add-binary/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 59,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2058156454,
+    "solvedAt": "2026-07-06T14:38:08Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9 MB",
+    "memoryBytes": 9036000,
+    "memoryBeats": 30.7
+  },
+  "solves": [
+    {
+      "id": 2058156454,
+      "solvedAt": "2026-07-06T14:38:08Z"
+    }
+  ]
+}
