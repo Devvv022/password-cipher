@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 1260,
+  "slug": "shift-2d-grid",
+  "title": "Shift 2D Grid",
+  "url": "https://leetcode.com/problems/shift-2d-grid/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 74.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2074817113,
+    "solvedAt": "2026-07-20T16:28:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "19.4 MB",
+    "memoryBytes": 19376000,
+    "memoryBeats": 6.35
+  },
+  "solves": [
+    {
+      "id": 2074638449,
+      "solvedAt": "2026-07-20T14:00:06Z"
+    },
+    {
+      "id": 2074638798,
+      "solvedAt": "2026-07-20T14:00:24Z"
+    },
+    {
+      "id": 2074806770,
+      "solvedAt": "2026-07-20T16:20:40Z"
+    },
+    {
+      "id": 2074817113,
+      "solvedAt": "2026-07-20T16:28:13Z"
+    }
+  ]
+}

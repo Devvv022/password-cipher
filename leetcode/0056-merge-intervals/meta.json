@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 56,
+  "slug": "merge-intervals",
+  "title": "Merge Intervals",
+  "url": "https://leetcode.com/problems/merge-intervals/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Quicksort",
+      "slug": "quicksort"
+    }
+  ],
+  "acceptance": 53.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2071273204,
+    "solvedAt": "2026-07-17T15:30:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "6 ms",
+    "runtimeMs": 6,
+    "runtimeBeats": 49.65,
+    "memory": "23.7 MB",
+    "memoryBytes": 23668000,
+    "memoryBeats": 84.23
+  },
+  "solves": [
+    {
+      "id": 2071273204,
+      "solvedAt": "2026-07-17T15:30:54Z"
+    }
+  ]
+}

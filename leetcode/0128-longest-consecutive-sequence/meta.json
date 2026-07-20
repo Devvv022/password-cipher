@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 128,
+  "slug": "longest-consecutive-sequence",
+  "title": "Longest Consecutive Sequence",
+  "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    }
+  ],
+  "acceptance": 47.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2072234708,
+    "solvedAt": "2026-07-18T13:12:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "19 ms",
+    "runtimeMs": 19,
+    "runtimeBeats": 93,
+    "memory": "60.2 MB",
+    "memoryBytes": 60248000,
+    "memoryBeats": 94.08
+  },
+  "solves": [
+    {
+      "id": 2060366870,
+      "solvedAt": "2026-07-08T10:18:15Z"
+    },
+    {
+      "id": 2072234708,
+      "solvedAt": "2026-07-18T13:12:27Z"
+    }
+  ]
+}
