@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 515,
+  "slug": "find-largest-value-in-each-tree-row",
+  "title": "Find Largest Value in Each Tree Row",
+  "url": "https://leetcode.com/problems/find-largest-value-in-each-tree-row/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 66.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2078718131,
+    "solvedAt": "2026-07-23T17:17:47Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "22.8 MB",
+    "memoryBytes": 22752000,
+    "memoryBeats": 56.99
+  },
+  "solves": [
+    {
+      "id": 2078718131,
+      "solvedAt": "2026-07-23T17:17:47Z"
+    }
+  ]
+}

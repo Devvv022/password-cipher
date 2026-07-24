@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 404,
+  "slug": "sum-of-left-leaves",
+  "title": "Sum of Left Leaves",
+  "url": "https://leetcode.com/problems/sum-of-left-leaves/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 63.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2078787353,
+    "solvedAt": "2026-07-23T18:44:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "16.2 MB",
+    "memoryBytes": 16192000,
+    "memoryBeats": 34.86
+  },
+  "solves": [
+    {
+      "id": 2078787353,
+      "solvedAt": "2026-07-23T18:44:36Z"
+    }
+  ]
+}
