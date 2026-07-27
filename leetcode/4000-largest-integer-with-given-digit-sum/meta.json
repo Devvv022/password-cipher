@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 4000,
+  "slug": "largest-integer-with-given-digit-sum",
+  "title": "Largest Integer With Given Digit Sum",
+  "url": "https://leetcode.com/problems/largest-integer-with-given-digit-sum/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 61.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2081368488,
+    "solvedAt": "2026-07-26T02:47:36Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.5 MB",
+    "memoryBytes": 8480000,
+    "memoryBeats": 14.55
+  },
+  "solves": [
+    {
+      "id": 2081368488,
+      "solvedAt": "2026-07-26T02:47:36Z"
+    }
+  ]
+}

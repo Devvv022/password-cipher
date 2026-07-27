@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3536,
+  "slug": "maximum-product-of-two-digits",
+  "title": "Maximum Product of Two Digits",
+  "url": "https://leetcode.com/problems/maximum-product-of-two-digits/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 75.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2080494422,
+    "solvedAt": "2026-07-25T08:28:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.7 MB",
+    "memoryBytes": 8672000,
+    "memoryBeats": 57.08
+  },
+  "solves": [
+    {
+      "id": 2080487656,
+      "solvedAt": "2026-07-25T08:21:14Z"
+    },
+    {
+      "id": 2080494422,
+      "solvedAt": "2026-07-25T08:28:21Z"
+    }
+  ]
+}

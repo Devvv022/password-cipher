@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1464,
+  "slug": "maximum-product-of-two-elements-in-an-array",
+  "title": "Maximum Product of Two Elements in an Array",
+  "url": "https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "acceptance": 85,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2083421282,
+    "solvedAt": "2026-07-27T13:46:18Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "13.3 MB",
+    "memoryBytes": 13340000,
+    "memoryBeats": 76.63
+  },
+  "solves": [
+    {
+      "id": 2083421282,
+      "solvedAt": "2026-07-27T13:46:17Z"
+    }
+  ]
+}

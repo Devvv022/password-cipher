@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 4001,
+  "slug": "aggregate-two-time-series",
+  "title": "Aggregate Two Time Series",
+  "url": "https://leetcode.com/problems/aggregate-two-time-series/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 57.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2083388573,
+    "solvedAt": "2026-07-27T13:19:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "94 ms",
+    "runtimeMs": 94,
+    "runtimeBeats": 93.75,
+    "memory": "350.1 MB",
+    "memoryBytes": 350076000,
+    "memoryBeats": 61.88
+  },
+  "solves": [
+    {
+      "id": 2083379084,
+      "solvedAt": "2026-07-27T13:10:55Z"
+    },
+    {
+      "id": 2083388573,
+      "solvedAt": "2026-07-27T13:19:12Z"
+    }
+  ]
+}
