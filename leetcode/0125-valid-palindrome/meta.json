@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 125,
+  "slug": "valid-palindrome",
+  "title": "Valid Palindrome",
+  "url": "https://leetcode.com/problems/valid-palindrome/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 54.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2084383488,
+    "solvedAt": "2026-07-28T07:15:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "10.3 MB",
+    "memoryBytes": 10348000,
+    "memoryBeats": 12.7
+  },
+  "solves": [
+    {
+      "id": 2084383488,
+      "solvedAt": "2026-07-28T07:15:15Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 443,
+  "slug": "string-compression",
+  "title": "String Compression",
+  "url": "https://leetcode.com/problems/string-compression/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 61.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2085673329,
+    "solvedAt": "2026-07-29T06:09:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "13.8 MB",
+    "memoryBytes": 13840000,
+    "memoryBeats": 32.21
+  },
+  "solves": [
+    {
+      "id": 2085673329,
+      "solvedAt": "2026-07-29T06:09:10Z"
+    }
+  ]
+}
