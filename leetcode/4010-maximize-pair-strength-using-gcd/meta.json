@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 4010,
+  "slug": "maximize-pair-strength-using-gcd",
+  "title": "Maximize Pair Strength Using GCD",
+  "url": "https://leetcode.com/problems/maximize-pair-strength-using-gcd/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "acceptance": 48.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2090698921,
+    "solvedAt": "2026-08-02T02:46:20Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "731 ms",
+    "runtimeMs": 731,
+    "runtimeBeats": 81.55,
+    "memory": "37.4 MB",
+    "memoryBytes": 37396000,
+    "memoryBeats": 32.74
+  },
+  "solves": [
+    {
+      "id": 2090698921,
+      "solvedAt": "2026-08-02T02:46:20Z"
+    }
+  ]
+}

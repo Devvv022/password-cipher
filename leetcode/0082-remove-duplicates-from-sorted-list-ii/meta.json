@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 82,
+  "slug": "remove-duplicates-from-sorted-list-ii",
+  "title": "Remove Duplicates from Sorted List II",
+  "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 53,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2087044475,
+    "solvedAt": "2026-07-30T06:14:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15.5 MB",
+    "memoryBytes": 15524000,
+    "memoryBeats": 87.99
+  },
+  "solves": [
+    {
+      "id": 2087044475,
+      "solvedAt": "2026-07-30T06:14:02Z"
+    }
+  ]
+}
