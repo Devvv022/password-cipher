@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3731,
+  "slug": "find-missing-elements",
+  "title": "Find Missing Elements",
+  "url": "https://leetcode.com/problems/find-missing-elements/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 88.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2093743977,
+    "solvedAt": "2026-08-04T09:09:30Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 89.37,
+    "memory": "32.2 MB",
+    "memoryBytes": 32220000,
+    "memoryBeats": 62.95
+  },
+  "solves": [
+    {
+      "id": 2093743977,
+      "solvedAt": "2026-08-04T09:09:29Z"
+    }
+  ]
+}

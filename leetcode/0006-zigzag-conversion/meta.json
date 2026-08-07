@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 6,
+  "slug": "zigzag-conversion",
+  "title": "Zigzag Conversion",
+  "url": "https://leetcode.com/problems/zigzag-conversion/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 55.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2098321333,
+    "solvedAt": "2026-08-07T18:05:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "4 ms",
+    "runtimeMs": 4,
+    "runtimeBeats": 86.36,
+    "memory": "11 MB",
+    "memoryBytes": 11016000,
+    "memoryBeats": 87.54
+  },
+  "solves": [
+    {
+      "id": 1970797009,
+      "solvedAt": "2026-04-06T17:12:20Z"
+    },
+    {
+      "id": 2098321333,
+      "solvedAt": "2026-08-07T18:05:16Z"
+    }
+  ]
+}

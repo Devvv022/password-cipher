@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 877,
+  "slug": "stone-game",
+  "title": "Stone Game",
+  "url": "https://leetcode.com/problems/stone-game/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Minimax",
+      "slug": "minimax-algorithm"
+    },
+    {
+      "name": "Game Theory",
+      "slug": "game-theory"
+    },
+    {
+      "name": "Zero-Sum Game",
+      "slug": "zero-sum-game"
+    }
+  ],
+  "acceptance": 77.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2091402348,
+    "solvedAt": "2026-08-02T13:26:38Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "10.6 MB",
+    "memoryBytes": 10556000,
+    "memoryBeats": 44.53
+  },
+  "solves": [
+    {
+      "id": 2091402348,
+      "solvedAt": "2026-08-02T13:26:38Z"
+    }
+  ]
+}

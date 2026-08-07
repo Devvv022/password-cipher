@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 164,
+  "slug": "maximum-gap",
+  "title": "Maximum Gap",
+  "url": "https://leetcode.com/problems/maximum-gap/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Bucket Sort",
+      "slug": "bucket-sort"
+    },
+    {
+      "name": "Radix Sort",
+      "slug": "radix-sort"
+    },
+    {
+      "name": "Pigeonhole Principle",
+      "slug": "pigeonhole-principle"
+    }
+  ],
+  "acceptance": 53.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2095680817,
+    "solvedAt": "2026-08-05T17:26:42Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "287 ms",
+    "runtimeMs": 287,
+    "runtimeBeats": 5.02,
+    "memory": "129.6 MB",
+    "memoryBytes": 129640000,
+    "memoryBeats": 5.02
+  },
+  "solves": [
+    {
+      "id": 2095680817,
+      "solvedAt": "2026-08-05T17:26:41Z"
+    }
+  ]
+}
