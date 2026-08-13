@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 86,
+  "slug": "partition-list",
+  "title": "Partition List",
+  "url": "https://leetcode.com/problems/partition-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 62.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2105926817,
+    "solvedAt": "2026-08-13T19:58:59Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15 MB",
+    "memoryBytes": 15040000,
+    "memoryBeats": 6.98
+  },
+  "solves": [
+    {
+      "id": 2087146730,
+      "solvedAt": "2026-07-30T07:29:37Z"
+    },
+    {
+      "id": 2105926817,
+      "solvedAt": "2026-08-13T19:58:58Z"
+    }
+  ]
+}

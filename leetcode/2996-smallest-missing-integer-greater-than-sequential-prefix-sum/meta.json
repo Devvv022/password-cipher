@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2996,
+  "slug": "smallest-missing-integer-greater-than-sequential-prefix-sum",
+  "title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+  "url": "https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 50.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2102916079,
+    "solvedAt": "2026-08-11T13:58:44Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "23.1 MB",
+    "memoryBytes": 23128000,
+    "memoryBeats": 6.18
+  },
+  "solves": [
+    {
+      "id": 2102914000,
+      "solvedAt": "2026-08-11T13:57:12Z"
+    },
+    {
+      "id": 2102916079,
+      "solvedAt": "2026-08-11T13:58:44Z"
+    }
+  ]
+}

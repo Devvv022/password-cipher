@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2958,
+  "slug": "length-of-longest-subarray-with-at-most-k-frequency",
+  "title": "Length of Longest Subarray With at Most K Frequency",
+  "url": "https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 60.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2104454418,
+    "solvedAt": "2026-08-12T16:30:42Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "203 ms",
+    "runtimeMs": 203,
+    "runtimeBeats": 5.99,
+    "memory": "150.3 MB",
+    "memoryBytes": 150260000,
+    "memoryBeats": 18.35
+  },
+  "solves": [
+    {
+      "id": 2104454418,
+      "solvedAt": "2026-08-12T16:30:42Z"
+    }
+  ]
+}

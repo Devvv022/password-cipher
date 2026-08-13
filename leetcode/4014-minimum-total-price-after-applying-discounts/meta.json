@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 4014,
+  "slug": "minimum-total-price-after-applying-discounts",
+  "title": "Minimum Total Price After Applying Discounts",
+  "url": "https://leetcode.com/problems/minimum-total-price-after-applying-discounts/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 71.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2099736969,
+    "solvedAt": "2026-08-09T02:50:18Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "73 ms",
+    "runtimeMs": 73,
+    "runtimeBeats": 43.05,
+    "memory": "223.5 MB",
+    "memoryBytes": 223460000,
+    "memoryBeats": 66.76
+  },
+  "solves": [
+    {
+      "id": 2099736969,
+      "solvedAt": "2026-08-09T02:50:17Z"
+    }
+  ]
+}
