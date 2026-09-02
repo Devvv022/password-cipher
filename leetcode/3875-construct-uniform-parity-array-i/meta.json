@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3875,
+  "slug": "construct-uniform-parity-array-i",
+  "title": "Construct Uniform Parity Array I",
+  "url": "https://leetcode.com/problems/construct-uniform-parity-array-i/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 85.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2127974622,
+    "solvedAt": "2026-09-02T04:45:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 34.4,
+    "memory": "30.1 MB",
+    "memoryBytes": 30084000,
+    "memoryBeats": 88.7
+  },
+  "solves": [
+    {
+      "id": 2127974622,
+      "solvedAt": "2026-09-02T04:45:54Z"
+    }
+  ]
+}

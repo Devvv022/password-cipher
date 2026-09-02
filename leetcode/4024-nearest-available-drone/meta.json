@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 4024,
+  "slug": "nearest-available-drone",
+  "title": "Nearest Available Drone",
+  "url": "https://leetcode.com/problems/nearest-available-drone/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "acceptance": 66.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2109105928,
+    "solvedAt": "2026-08-16T14:44:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "55.1 MB",
+    "memoryBytes": 55128000,
+    "memoryBeats": 86.5
+  },
+  "solves": [
+    {
+      "id": 2109105928,
+      "solvedAt": "2026-08-16T14:44:51Z"
+    }
+  ]
+}
