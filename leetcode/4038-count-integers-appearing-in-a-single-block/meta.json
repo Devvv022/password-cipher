@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 4038,
+  "slug": "count-integers-appearing-in-a-single-block",
+  "title": "Count Integers Appearing in a Single Block",
+  "url": "https://leetcode.com/problems/count-integers-appearing-in-a-single-block/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 44.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2130392990,
+    "solvedAt": "2026-09-04T06:44:42Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "20.8 MB",
+    "memoryBytes": 20792000,
+    "memoryBeats": 56.07
+  },
+  "solves": [
+    {
+      "id": 2130392990,
+      "solvedAt": "2026-09-04T06:44:42Z"
+    }
+  ]
+}

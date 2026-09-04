@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 105,
+  "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+  "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+  "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 70,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2128476707,
+    "solvedAt": "2026-09-02T13:33:20Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "26 ms",
+    "runtimeMs": 26,
+    "runtimeBeats": 8.03,
+    "memory": "76.1 MB",
+    "memoryBytes": 76056000,
+    "memoryBeats": 5.72
+  },
+  "solves": [
+    {
+      "id": 2128476707,
+      "solvedAt": "2026-09-02T13:33:20Z"
+    }
+  ]
+}
