@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 4043,
+  "slug": "count-rotations-with-exactly-k-equal-adjacent-pairs",
+  "title": "Count Rotations With Exactly K Equal Adjacent Pairs",
+  "url": "https://leetcode.com/problems/count-rotations-with-exactly-k-equal-adjacent-pairs/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "acceptance": 71.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2132405399,
+    "solvedAt": "2026-09-06T03:58:42Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 52.63,
+    "memory": "9.4 MB",
+    "memoryBytes": 9412000,
+    "memoryBeats": 71.43
+  },
+  "solves": [
+    {
+      "id": 2132405399,
+      "solvedAt": "2026-09-06T03:58:41Z"
+    }
+  ]
+}
