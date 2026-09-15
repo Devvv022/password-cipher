@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 4052,
+  "slug": "cyclically-shift-rows-and-columns",
+  "title": "Cyclically Shift Rows and Columns",
+  "url": "https://leetcode.com/problems/cyclically-shift-rows-and-columns/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 75.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2140145496,
+    "solvedAt": "2026-09-13T03:05:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 75.59,
+    "memory": "73.2 MB",
+    "memoryBytes": 73192000,
+    "memoryBeats": 69.95
+  },
+  "solves": [
+    {
+      "id": 2140145496,
+      "solvedAt": "2026-09-13T03:05:34Z"
+    }
+  ]
+}
