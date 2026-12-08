@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 230,
+  "slug": "kth-smallest-element-in-a-bst",
+  "title": "Kth Smallest Element in a BST",
+  "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 77.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2211976186,
+    "solvedAt": "2026-12-08T04:28:58Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "24.5 MB",
+    "memoryBytes": 24496000,
+    "memoryBeats": 40.83
+  },
+  "solves": [
+    {
+      "id": 2211976186,
+      "solvedAt": "2026-12-08T04:28:57Z"
+    }
+  ]
+}

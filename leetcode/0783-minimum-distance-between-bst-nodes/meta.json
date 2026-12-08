@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 783,
+  "slug": "minimum-distance-between-bst-nodes",
+  "title": "Minimum Distance Between BST Nodes",
+  "url": "https://leetcode.com/problems/minimum-distance-between-bst-nodes/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 62.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2211963842,
+    "solvedAt": "2026-12-08T04:12:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "12.3 MB",
+    "memoryBytes": 12288000,
+    "memoryBeats": 90.76
+  },
+  "solves": [
+    {
+      "id": 2211963842,
+      "solvedAt": "2026-12-08T04:12:03Z"
+    }
+  ]
+}

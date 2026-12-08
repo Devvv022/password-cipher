@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 98,
+  "slug": "validate-binary-search-tree",
+  "title": "Validate Binary Search Tree",
+  "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 36.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2211948396,
+    "solvedAt": "2026-12-08T03:47:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "21.7 MB",
+    "memoryBytes": 21716000,
+    "memoryBeats": 80.43
+  },
+  "solves": [
+    {
+      "id": 2211940642,
+      "solvedAt": "2026-12-08T03:32:29Z"
+    },
+    {
+      "id": 2211948396,
+      "solvedAt": "2026-12-08T03:47:26Z"
+    }
+  ]
+}

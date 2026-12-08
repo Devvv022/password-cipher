@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 450,
+  "slug": "delete-node-in-a-bst",
+  "title": "Delete Node in a BST",
+  "url": "https://leetcode.com/problems/delete-node-in-a-bst/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 55.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2211520528,
+    "solvedAt": "2026-12-07T13:16:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "34.2 MB",
+    "memoryBytes": 34248000,
+    "memoryBeats": 72.8
+  },
+  "solves": [
+    {
+      "id": 2211520528,
+      "solvedAt": "2026-12-07T13:16:11Z"
+    }
+  ]
+}
