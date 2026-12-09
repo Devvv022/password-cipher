@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 938,
+  "slug": "range-sum-of-bst",
+  "title": "Range Sum of BST",
+  "url": "https://leetcode.com/problems/range-sum-of-bst/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 87.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2212775966,
+    "solvedAt": "2026-12-09T03:09:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "65 MB",
+    "memoryBytes": 64992000,
+    "memoryBeats": 40.89
+  },
+  "solves": [
+    {
+      "id": 2212775966,
+      "solvedAt": "2026-12-09T03:09:32Z"
+    }
+  ]
+}

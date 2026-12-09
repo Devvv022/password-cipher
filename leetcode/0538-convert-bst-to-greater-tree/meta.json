@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 538,
+  "slug": "convert-bst-to-greater-tree",
+  "title": "Convert BST to Greater Tree",
+  "url": "https://leetcode.com/problems/convert-bst-to-greater-tree/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 72.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2212779372,
+    "solvedAt": "2026-12-09T03:17:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "35.1 MB",
+    "memoryBytes": 35064000,
+    "memoryBeats": 22.59
+  },
+  "solves": [
+    {
+      "id": 2212779372,
+      "solvedAt": "2026-12-09T03:17:21Z"
+    }
+  ]
+}

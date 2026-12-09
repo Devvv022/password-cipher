@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 530,
+  "slug": "minimum-absolute-difference-in-bst",
+  "title": "Minimum Absolute Difference in BST",
+  "url": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 60,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2212774401,
+    "solvedAt": "2026-12-09T03:05:46Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "25.5 MB",
+    "memoryBytes": 25468000,
+    "memoryBeats": 40.27
+  },
+  "solves": [
+    {
+      "id": 2212774401,
+      "solvedAt": "2026-12-09T03:05:46Z"
+    }
+  ]
+}
