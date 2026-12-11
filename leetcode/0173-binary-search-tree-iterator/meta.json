@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 173,
+  "slug": "binary-search-tree-iterator",
+  "title": "Binary Search Tree Iterator",
+  "url": "https://leetcode.com/problems/binary-search-tree-iterator/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    },
+    {
+      "name": "Iterator",
+      "slug": "iterator"
+    }
+  ],
+  "acceptance": 77.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2213176771,
+    "solvedAt": "2026-12-09T13:08:58Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "19 ms",
+    "runtimeMs": 19,
+    "runtimeBeats": 20.05,
+    "memory": "32 MB",
+    "memoryBytes": 32032000,
+    "memoryBeats": 16.38
+  },
+  "solves": [
+    {
+      "id": 2213176771,
+      "solvedAt": "2026-12-09T13:08:58Z"
+    }
+  ]
+}

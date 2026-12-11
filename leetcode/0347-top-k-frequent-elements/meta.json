@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "number": 347,
+  "slug": "top-k-frequent-elements",
+  "title": "Top K Frequent Elements",
+  "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Bucket Sort",
+      "slug": "bucket-sort"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    },
+    {
+      "name": "Quickselect",
+      "slug": "quickselect"
+    }
+  ],
+  "acceptance": 67.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2214981627,
+    "solvedAt": "2026-12-11T19:06:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 83.31,
+    "memory": "18 MB",
+    "memoryBytes": 18032000,
+    "memoryBeats": 46.94
+  },
+  "solves": [
+    {
+      "id": 2214981627,
+      "solvedAt": "2026-12-11T19:06:14Z"
+    }
+  ]
+}

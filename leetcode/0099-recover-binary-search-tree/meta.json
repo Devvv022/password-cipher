@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 99,
+  "slug": "recover-binary-search-tree",
+  "title": "Recover Binary Search Tree",
+  "url": "https://leetcode.com/problems/recover-binary-search-tree/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 61.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2213193868,
+    "solvedAt": "2026-12-09T13:34:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 69.55,
+    "memory": "60.9 MB",
+    "memoryBytes": 60948000,
+    "memoryBeats": 16.87
+  },
+  "solves": [
+    {
+      "id": 2213193629,
+      "solvedAt": "2026-12-09T13:33:54Z"
+    },
+    {
+      "id": 2213193868,
+      "solvedAt": "2026-12-09T13:34:16Z"
+    }
+  ]
+}
