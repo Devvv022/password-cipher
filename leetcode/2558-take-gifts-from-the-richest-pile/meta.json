@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2558,
+  "slug": "take-gifts-from-the-richest-pile",
+  "title": "Take Gifts From the Richest Pile",
+  "url": "https://leetcode.com/problems/take-gifts-from-the-richest-pile/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 75.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2216770924,
+    "solvedAt": "2026-12-14T09:44:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 25.66,
+    "memory": "13 MB",
+    "memoryBytes": 12992000,
+    "memoryBeats": 66.21
+  },
+  "solves": [
+    {
+      "id": 2216770924,
+      "solvedAt": "2026-12-14T09:44:20Z"
+    }
+  ]
+}

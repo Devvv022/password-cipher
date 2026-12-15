@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1046,
+  "slug": "last-stone-weight",
+  "title": "Last Stone Weight",
+  "url": "https://leetcode.com/problems/last-stone-weight/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "acceptance": 66.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2217845767,
+    "solvedAt": "2026-12-15T17:06:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9.9 MB",
+    "memoryBytes": 9944000,
+    "memoryBeats": 16.29
+  },
+  "solves": [
+    {
+      "id": 2216764633,
+      "solvedAt": "2026-12-14T09:36:01Z"
+    },
+    {
+      "id": 2217845767,
+      "solvedAt": "2026-12-15T17:06:03Z"
+    }
+  ]
+}

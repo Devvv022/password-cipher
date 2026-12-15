@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1331,
+  "slug": "rank-transform-of-an-array",
+  "title": "Rank Transform of an Array",
+  "url": "https://leetcode.com/problems/rank-transform-of-an-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 74.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2215580823,
+    "solvedAt": "2026-12-12T17:17:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "22 ms",
+    "runtimeMs": 22,
+    "runtimeBeats": 95.53,
+    "memory": "37.6 MB",
+    "memoryBytes": 37628000,
+    "memoryBeats": 89.28
+  },
+  "solves": [
+    {
+      "id": 2215580823,
+      "solvedAt": "2026-12-12T17:17:50Z"
+    }
+  ]
+}

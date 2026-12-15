@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 703,
+  "slug": "kth-largest-element-in-a-stream",
+  "title": "Kth Largest Element in a Stream",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    },
+    {
+      "name": "Data Stream",
+      "slug": "data-stream"
+    }
+  ],
+  "acceptance": 61.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2216788415,
+    "solvedAt": "2026-12-14T10:08:00Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "22 ms",
+    "runtimeMs": 22,
+    "runtimeBeats": 45.8,
+    "memory": "33.2 MB",
+    "memoryBytes": 33196000,
+    "memoryBeats": 21.3
+  },
+  "solves": [
+    {
+      "id": 2216788415,
+      "solvedAt": "2026-12-14T10:08:00Z"
+    }
+  ]
+}
