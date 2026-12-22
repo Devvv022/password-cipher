@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 25,
+  "slug": "reverse-nodes-in-k-group",
+  "title": "Reverse Nodes in k-Group",
+  "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 67.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220729335,
+    "solvedAt": "2026-12-19T18:15:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "16.4 MB",
+    "memoryBytes": 16412000,
+    "memoryBeats": 35.83
+  },
+  "solves": [
+    {
+      "id": 2042846810,
+      "solvedAt": "2026-06-23T04:23:17Z"
+    },
+    {
+      "id": 2220729335,
+      "solvedAt": "2026-12-19T18:15:08Z"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 101,
+  "slug": "symmetric-tree",
+  "title": "Symmetric Tree",
+  "url": "https://leetcode.com/problems/symmetric-tree/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 62.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220038354,
+    "solvedAt": "2026-12-18T18:29:40Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "18.3 MB",
+    "memoryBytes": 18288000,
+    "memoryBeats": 92.16
+  },
+  "solves": [
+    {
+      "id": 2219340977,
+      "solvedAt": "2026-12-17T17:34:27Z"
+    },
+    {
+      "id": 2220038354,
+      "solvedAt": "2026-12-18T18:29:40Z"
+    }
+  ]
+}
