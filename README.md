@@ -17,3 +17,12 @@ the original password.
 This implementation is for educational purposes only and is not recommended
 for real-world password storage.# password-cipher
 Simple password protection system using cipher-decipher
+
+<!-- solvecommit:start -->
+## Solved problems
+
+| Platform | Solved |
+| :-- | --: |
+| [LeetCode](leetcode) | 1 |
+| **Total** | **1** |
+<!-- solvecommit:end -->
