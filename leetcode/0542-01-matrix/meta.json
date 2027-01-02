@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 542,
+  "slug": "01-matrix",
+  "title": "01 Matrix",
+  "url": "https://leetcode.com/problems/01-matrix/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 55.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2230496386,
+    "solvedAt": "2027-01-02T16:22:57Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "26 ms",
+    "runtimeMs": 26,
+    "runtimeBeats": 30.45,
+    "memory": "38.7 MB",
+    "memoryBytes": 38704000,
+    "memoryBeats": 23.89
+  },
+  "solves": [
+    {
+      "id": 2230496386,
+      "solvedAt": "2027-01-02T16:22:56Z"
+    }
+  ]
+}
